@@ -1,0 +1,20 @@
+[package]
+name = "sqlite-allocator-testing"
+version = "0.1.0"
+edition = "2024"
+
+
+[dependencies.libsqlite3-sys]
+# See `sqlx-sqlite/src/lib.rs` for details.
+version = ">=0.30.1, <0.41.0"
+default-features = false
+features = [
+    "pkg-config",
+    "vcpkg",
+    "preupdate_hook",
+    "buildtime_bindgen",
+    "unlock_notify"
+]
+
+[dependencies]
+thiserror = "2.0.27"
